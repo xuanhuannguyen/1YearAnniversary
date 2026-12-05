@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 380">
+  <defs>
+    <!-- 3D Fox Fur Gradients -->
+    <radialGradient id="nickFur" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="55%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </radialGradient>
+    <radialGradient id="nickCheek" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="65%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </radialGradient>
+    <linearGradient id="nickEarOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="70%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+    <linearGradient id="nickEarInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+    <!-- 3D Emerald Eyes -->
+    <radialGradient id="nickEye" cx="40%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <!-- 3D Pink Hawaiian Shirt (Zootopia 2) -->
+    <linearGradient id="nickShirt" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="52%" stop-color="#db2777"/>
+      <stop offset="100%" stop-color="#9d174d"/>
+    </linearGradient>
+    <!-- Floral Tie -->
+    <linearGradient id="nickTie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="55%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+    <linearGradient id="nickPants" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="nickTail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="65%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="goldBadgeN" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <filter id="drop3dN" x="-20%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#431407" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Ground 3D Shadow -->
+  <ellipse cx="140" cy="360" rx="64" ry="12" fill="#64748b" opacity="0.28"/>
+
+  <g filter="url(#drop3dN)">
+    <!-- Fluffy 3D Fox Tail -->
+    <path d="M164 270 Q240 240 256 286 Q262 325 202 322 Q165 318 156 288 Z" fill="url(#nickTail)"/>
+    <path d="M226 266 Q256 276 254 298 Q242 316 220 310 Q235 288 226 266 Z" fill="#fff7ed"/>
+
+    <!-- Legs & Dark Brown Fox Paws -->
+    <path d="M108 278 L104 344 L86 356 Q78 362 96 364 L124 360 L132 280 Z" fill="#7c2d12"/>
+    <path d="M102 272 L134 272 L132 332 L100 332 Z" fill="url(#nickPants)"/>
+    <path d="M142 278 L156 344 L182 354 Q194 360 174 364 L144 362 L134 280 Z" fill="#7c2d12"/>
+    <path d="M136 272 L168 272 L170 332 L138 332 Z" fill="url(#nickPants)"/>
+
+    <!-- Pink Hawaiian Shirt -->
+    <path d="M96 164 Q136 154 176 164 L186 276 Q136 286 88 276 Z" fill="url(#nickShirt)"/>
+    <!-- Subtle Tropical Flower Print on Shirt -->
+    <g fill="#fbcfe8" opacity="0.32">
+      <circle cx="114" cy="202" r="9"/><circle cx="164" cy="222" r="10"/><circle cx="116" cy="252" r="8"/>
+    </g>
+    <!-- Shirt Collar -->
+    <polygon points="116,162 136,184 108,186" fill="#be185d"/>
+    <polygon points="156,162 136,184 164,186" fill="#be185d"/>
+    <!-- Floral Tie -->
+    <path d="M132 174 L142 174 L148 258 L137 272 L126 258 Z" fill="url(#nickTie)"/>
+    <circle cx="137" cy="206" r="5" fill="#fbcfe8"/><circle cx="136" cy="236" r="5.5" fill="#ffffff" opacity="0.85"/>
+
+    <!-- Arms + Pink Short Sleeves & Gold Badge -->
+    <path d="M96 172 Q76 218 94 264 L110 262 Q98 220 112 184 Z" fill="url(#nickFur)"/>
+    <path d="M176 172 Q194 218 176 264 L160 262 Q172 220 160 184 Z" fill="url(#nickFur)"/>
+    <path d="M96 164 Q80 182 82 212 L108 210 L110 174 Z" fill="url(#nickShirt)"/>
+    <path d="M176 164 Q192 182 190 212 L164 210 L162 174 Z" fill="url(#nickShirt)"/>
+    <ellipse cx="102" cy="266" rx="11" ry="10" fill="#7c2d12"/>
+    <ellipse cx="168" cy="266" rx="11" ry="10" fill="#7c2d12"/>
+    <polygon points="94,258 106,260 104,274 94,277 84,274 82,260" fill="url(#goldBadgeN)" stroke="#fef9c3" stroke-width="1.5"/>
+
+    <!-- Tall Pointed Fox Ears with Dark Tips -->
+    <g transform="rotate(-14 102 82)">
+      <path d="M84 106 L104 10 L124 106 Z" fill="url(#nickEarOuter)"/>
+      <path d="M93 98 L104 34 L115 98 Z" fill="url(#nickEarInner)"/>
+      <path d="M98 36 L104 10 L110 36 Z" fill="#431407"/>
+    </g>
+    <g transform="rotate(14 170 82)">
+      <path d="M148 106 L168 10 L188 106 Z" fill="url(#nickEarOuter)"/>
+      <path d="M157 98 L168 34 L179 98 Z" fill="url(#nickEarInner)"/>
+      <path d="M162 36 L168 10 L174 36 Z" fill="#431407"/>
+    </g>
+
+    <!-- 3D Fox Head & Fluffy Cheek Tufts -->
+    <path d="M82 124 Q86 78 136 78 Q186 78 190 124 Q202 142 172 162 Q136 174 100 162 Q70 142 82 124 Z" fill="url(#nickFur)"/>
+    <path d="M74 138 Q98 122 136 132 Q174 122 198 138 Q182 164 136 170 Q90 164 74 138 Z" fill="url(#nickCheek)"/>
+
+    <!-- Sly 3D Emerald Eyes + Half-Lidded Smirk -->
+    <g>
+      <ellipse cx="114" cy="118" rx="14" ry="12" fill="#fef3c7"/>
+      <circle cx="116" cy="120" r="8" fill="url(#nickEye)"/>
+      <circle cx="116" cy="120" r="4" fill="#052e16"/>
+      <circle cx="113" cy="117" r="2.6" fill="#ffffff"/>
+      <!-- Half-lidded cool eyelid -->
+      <path d="M98 112 Q114 106 130 114 L128 106 Q114 102 98 108 Z" fill="#ea580c"/>
+      <path d="M100 102 Q114 96 128 104" fill="none" stroke="#431407" stroke-width="3.5" stroke-linecap="round"/>
+
+      <ellipse cx="158" cy="118" rx="14" ry="12" fill="#fef3c7"/>
+      <circle cx="156" cy="120" r="8" fill="url(#nickEye)"/>
+      <circle cx="156" cy="120" r="4" fill="#052e16"/>
+      <circle cx="153" cy="117" r="2.6" fill="#ffffff"/>
+      <path d="M142 114 Q158 106 174 112 L174 108 Q158 102 144 106 Z" fill="#ea580c"/>
+      <path d="M144 104 Q158 96 172 102" fill="none" stroke="#431407" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Snout, Dark Fox Nose & Charming Smirk -->
+    <ellipse cx="136" cy="138" rx="10" ry="7" fill="#1e1b4b"/>
+    <ellipse cx="133" cy="136" rx="3.5" ry="1.8" fill="#cbd5e1" opacity="0.65"/>
+    <path d="M112 148 Q136 164 162 146" fill="none" stroke="#431407" stroke-width="3" stroke-linecap="round"/>
+    <path d="M159 144 Q164 146 163 151" fill="none" stroke="#431407" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

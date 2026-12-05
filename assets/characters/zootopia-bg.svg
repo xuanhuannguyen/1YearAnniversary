@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="zSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdce9"/>
+      <stop offset="48%" stop-color="#f5f8ff"/>
+      <stop offset="100%" stop-color="#cdeaff"/>
+    </linearGradient>
+    <linearGradient id="zCity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="zCity2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dreamy Baby Pink & Baby Blue Sky -->
+  <rect width="1440" height="900" fill="url(#zSky)"/>
+
+  <!-- Soft Pastel Clouds -->
+  <g fill="#ffffff" opacity="0.55">
+    <ellipse cx="220" cy="180" rx="140" ry="44"/><ellipse cx="300" cy="160" rx="95" ry="46"/>
+    <ellipse cx="1180" cy="210" rx="160" ry="48"/><ellipse cx="1100" cy="190" rx="90" ry="44"/>
+    <ellipse cx="720" cy="130" rx="120" ry="34"/>
+  </g>
+
+  <!-- Zootopia Skyline Silhouette (Savanna Central + Domes + Palms) -->
+  <g fill="url(#zCity)">
+    <rect x="40" y="640" width="68" height="260" rx="12"/>
+    <rect x="120" y="590" width="84" height="310" rx="14"/>
+    <path d="M220 900 V620 Q265 530 310 620 V900 Z"/>
+    <rect x="330" y="660" width="76" height="240" rx="10"/>
+    <!-- Iconic Center Leaf / Tower Silhouette -->
+    <path d="M670 900 L692 500 Q720 440 748 500 L770 900 Z"/>
+    <ellipse cx="720" cy="575" rx="68" ry="26" opacity="0.5"/>
+    <rect x="1030" y="650" width="82" height="250" rx="12"/>
+    <path d="M1130 900 V600 Q1185 520 1240 600 V900 Z"/>
+    <rect x="1260" y="580" width="88" height="320" rx="14"/>
+    <rect x="1360" y="645" width="68" height="255" rx="10"/>
+  </g>
+
+  <g fill="url(#zCity2)">
+    <rect x="0" y="720" width="1440" height="180"/>
+    <circle cx="520" cy="720" r="85"/>
+    <circle cx="920" cy="725" r="95"/>
+  </g>
+
+  <!-- Soft Character Silhouette Motifs (Judy & Nick Back-to-Back Watermarks) -->
+  <!-- Left Soft Judy Silhouette -->
+  <g transform="translate(80,350) scale(0.9)" fill="#60a5fa" opacity="0.14">
+    <ellipse cx="62" cy="56" rx="16" ry="52" transform="rotate(-12 62 56)"/>
+    <ellipse cx="102" cy="54" rx="16" ry="54" transform="rotate(10 102 54)"/>
+    <circle cx="82" cy="128" r="40"/>
+    <path d="M54 166 Q82 158 110 166 L118 250 H46 Z"/>
+    <circle cx="40" cy="222" r="16"/>
+  </g>
+
+  <!-- Right Soft Nick Silhouette -->
+  <g transform="translate(1190,310) scale(0.92)" fill="#f472b6" opacity="0.15">
+    <polygon points="56,92 74,10 92,92"/>
+    <polygon points="108,92 126,10 144,92"/>
+    <ellipse cx="100" cy="124" rx="46" ry="38"/>
+    <path d="M64 162 Q100 152 136 162 L148 272 H52 Z"/>
+    <path d="M142 246 Q216 218 228 264 Q232 302 174 298 Z"/>
+  </g>
+
+  <!-- Cute Zootopia Motifs: Paw Prints, Carrots, Police Stars -->
+  <!-- Paw Prints (Left Top & Right Bottom) -->
+  <g fill="#f472b6" opacity="0.18" transform="translate(160,115) rotate(-18)">
+    <ellipse cx="0" cy="16" rx="16" ry="13"/>
+    <circle cx="-18" cy="-4" r="6"/><circle cx="-6" cy="-12" r="6.5"/><circle cx="8" cy="-12" r="6.5"/><circle cx="19" cy="-3" r="6"/>
+  </g>
+  <g fill="#60a5fa" opacity="0.2" transform="translate(1280,145) rotate(16)">
+    <ellipse cx="0" cy="16" rx="16" ry="13"/>
+    <circle cx="-18" cy="-4" r="6"/><circle cx="-6" cy="-12" r="6.5"/><circle cx="8" cy="-12" r="6.5"/><circle cx="19" cy="-3" r="6"/>
+  </g>
+  <g fill="#60a5fa" opacity="0.18" transform="translate(260,760) rotate(12)">
+    <ellipse cx="0" cy="16" rx="14" ry="11"/>
+    <circle cx="-15" cy="-4" r="5.5"/><circle cx="-5" cy="-11" r="6"/><circle cx="7" cy="-11" r="6"/><circle cx="16" cy="-3" r="5.5"/>
+  </g>
+
+  <!-- Cute Pastel Carrots (Judy's favorite) -->
+  <g transform="translate(1150,740) rotate(28)" opacity="0.22">
+    <path d="M0 0 Q14 -6 22 0 L11 42 Z" fill="#fb923c"/>
+    <path d="M6 -2 Q0 -14 8 -18 M11 -2 Q11 -16 14 -18 M16 -2 Q22 -14 18 -18" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(360,260) rotate(-25)" opacity="0.2">
+    <path d="M0 0 Q12 -5 19 0 L9.5 36 Z" fill="#fb923c"/>
+    <path d="M5 -2 Q0 -12 7 -15 M10 -2 Q10 -14 12 -15 M14 -2 Q19 -12 16 -15" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle Police Badge Star & Hearts -->
+  <polygon points="1040,260 1052,265 1049,278 1040,282 1031,278 1028,265" fill="#eab308" opacity="0.22"/>
+  <path d="M720 230 C710 216 692 221 695 237 C697 251 720 266 720 266 C720 266 743 251 745 237 C748 221 730 216 720 230 Z" fill="#ff9ebb" opacity="0.24"/>
+</svg>

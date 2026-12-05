@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 340">
+  <defs>
+    <!-- 3D Fur Gradients -->
+    <radialGradient id="judyHead" cx="42%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#d8dee9"/>
+      <stop offset="55%" stop-color="#9aa5b8"/>
+      <stop offset="100%" stop-color="#687387"/>
+    </radialGradient>
+    <radialGradient id="judyMuzzle" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#eceff4"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <linearGradient id="judyEarOuter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="65%" stop-color="#8b97ab"/>
+      <stop offset="100%" stop-color="#5a6578"/>
+    </linearGradient>
+    <linearGradient id="judyEarInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9a8d4"/>
+      <stop offset="70%" stop-color="#fbcfe8"/>
+      <stop offset="100%" stop-color="#e5a3be"/>
+    </linearGradient>
+    <!-- 3D Eye Gradient (Violet) -->
+    <radialGradient id="judyEye" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="45%" stop-color="#7e22ce"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </radialGradient>
+    <!-- 3D Blue Denim Jacket -->
+    <linearGradient id="judyJacket" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="judyPants" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="goldBadge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <filter id="drop3dJ" x="-20%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#475569" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Ground 3D Shadow -->
+  <ellipse cx="130" cy="322" rx="56" ry="11" fill="#64748b" opacity="0.28"/>
+
+  <g filter="url(#drop3dJ)">
+    <!-- Fluffy White Cotton Tail -->
+    <circle cx="80" cy="240" r="18" fill="url(#judyMuzzle)"/>
+
+    <!-- Legs & Paws -->
+    <g>
+      <path d="M108 248 L96 298 L82 312 Q74 318 92 320 L114 318 L124 252 Z" fill="url(#judyPants)"/>
+      <ellipse cx="94" cy="316" rx="22" ry="8" fill="url(#judyMuzzle)"/>
+      <path d="M138 248 L156 296 L168 310 Q176 318 158 318 L140 315 L124 252 Z" fill="url(#judyPants)"/>
+      <ellipse cx="156" cy="315" rx="20" ry="8" fill="url(#judyMuzzle)"/>
+    </g>
+
+    <!-- Torso (Blue Jacket + Shirt + Belt + Badge) -->
+    <path d="M98 182 Q130 174 162 182 L168 252 Q130 262 92 252 Z" fill="url(#judyJacket)"/>
+    <!-- Light Blue Undershirt -->
+    <path d="M120 182 L140 182 L135 232 L125 232 Z" fill="#7dd3fc"/>
+    <!-- Belt & Gold Police Badge -->
+    <rect x="94" y="232" width="72" height="14" rx="5" fill="#1e293b"/>
+    <polygon points="142,231 154,234 152,247 142,250 132,247 130,234" fill="url(#goldBadge)" stroke="#fef9c3" stroke-width="1.5"/>
+
+    <!-- Crossed Arms (3D Jacket Sleeves + Paws) -->
+    <path d="M98 188 Q80 206 96 222 L142 222 Q152 216 146 206 L112 204 Z" fill="url(#judyJacket)" stroke="#1e40af" stroke-width="1.5"/>
+    <path d="M162 188 Q178 206 160 222 L118 222 Q108 216 114 206 L148 204 Z" fill="url(#judyJacket)" stroke="#1e40af" stroke-width="1.5"/>
+    <ellipse cx="148" cy="212" rx="11" ry="8" fill="url(#judyMuzzle)"/>
+    <ellipse cx="114" cy="212" rx="11" ry="8" fill="url(#judyMuzzle)"/>
+
+    <!-- Long Upright Bunny Ears -->
+    <g transform="rotate(-12 108 112)">
+      <ellipse cx="105" cy="60" rx="18" ry="56" fill="url(#judyEarOuter)"/>
+      <ellipse cx="106" cy="64" rx="10" ry="42" fill="url(#judyEarInner)"/>
+      <ellipse cx="105" cy="11" rx="8" ry="6" fill="#475569" opacity="0.65"/>
+    </g>
+    <g transform="rotate(10 152 112)">
+      <ellipse cx="154" cy="56" rx="18" ry="58" fill="url(#judyEarOuter)"/>
+      <ellipse cx="153" cy="60" rx="10" ry="44" fill="url(#judyEarInner)"/>
+      <ellipse cx="154" cy="6" rx="8" ry="6" fill="#475569" opacity="0.65"/>
+    </g>
+
+    <!-- 3D Head & Cheek Fluff -->
+    <ellipse cx="130" cy="140" rx="48" ry="44" fill="url(#judyHead)"/>
+    <path d="M84 148 Q75 156 88 164 Q105 178 130 178 Q155 178 172 164 Q185 156 176 148 Z" fill="url(#judyMuzzle)"/>
+
+    <!-- Expressive 3D Violet Eyes -->
+    <g>
+      <!-- Left Eye -->
+      <ellipse cx="110" cy="134" rx="15" ry="18" fill="#ffffff"/>
+      <ellipse cx="112" cy="135" rx="11" ry="14" fill="url(#judyEye)"/>
+      <circle cx="112" cy="136" r="6" fill="#1e1b4b"/>
+      <circle cx="107" cy="129" r="4" fill="#ffffff"/>
+      <circle cx="117" cy="141" r="2" fill="#ffffff" opacity="0.85"/>
+      <path d="M94 126 Q110 112 125 124" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Right Eye -->
+      <ellipse cx="150" cy="134" rx="15" ry="18" fill="#ffffff"/>
+      <ellipse cx="148" cy="135" rx="11" ry="14" fill="url(#judyEye)"/>
+      <circle cx="148" cy="136" r="6" fill="#1e1b4b"/>
+      <circle cx="143" cy="129" r="4" fill="#ffffff"/>
+      <circle cx="153" cy="141" r="2" fill="#ffffff" opacity="0.85"/>
+      <path d="M135 124 Q150 112 166 126" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Cute Pink Nose & Confident Smile -->
+    <ellipse cx="130" cy="153" rx="7" ry="5" fill="#fb7185"/>
+    <ellipse cx="128" cy="151.5" rx="2.5" ry="1.5" fill="#ffe4e6" opacity="0.85"/>
+    <path d="M114 162 Q130 174 146 162" fill="#ffffff" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+    <!-- Soft Blush -->
+    <ellipse cx="96" cy="152" rx="8" ry="4.5" fill="#f472b6" opacity="0.35"/>
+    <ellipse cx="164" cy="152" rx="8" ry="4.5" fill="#f472b6" opacity="0.35"/>
+  </g>
+</svg>

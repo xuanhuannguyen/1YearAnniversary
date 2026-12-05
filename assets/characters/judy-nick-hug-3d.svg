@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390">
+  <defs>
+    <!-- Judy 3D Gradients -->
+    <radialGradient id="jHeadH" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="58%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <radialGradient id="jMuzzleH" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <linearGradient id="jEarOutH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="65%" stop-color="#8b97ab"/>
+      <stop offset="100%" stop-color="#5a6578"/>
+    </linearGradient>
+    <linearGradient id="jEarInH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9a8d4"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+    <linearGradient id="jJacketH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="jPantsH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Nick 3D Gradients -->
+    <radialGradient id="nFurH" cx="45%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="55%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </radialGradient>
+    <radialGradient id="nCheekH" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="70%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </radialGradient>
+    <linearGradient id="nShirtH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="52%" stop-color="#db2777"/>
+      <stop offset="100%" stop-color="#9d174d"/>
+    </linearGradient>
+    <linearGradient id="nTieH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="nPantsH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="nTailH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="65%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <radialGradient id="hugGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd6e7" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#bae6fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dropHug" x="-20%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#475569" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Pastel Hug Aura -->
+  <ellipse cx="180" cy="215" rx="145" ry="135" fill="url(#hugGlow)"/>
+  <!-- Shared Ground Shadow -->
+  <ellipse cx="180" cy="368" rx="95" ry="13" fill="#64748b" opacity="0.28"/>
+
+  <g filter="url(#dropHug)">
+    <!-- Nick's Fluffy Tail curling around both -->
+    <path d="M242 276 Q326 244 334 294 Q338 338 268 334 Q236 330 228 300 Z" fill="url(#nTailH)"/>
+    <path d="M304 272 Q334 284 330 308 Q316 326 294 318 Q312 296 304 272 Z" fill="#fff7ed"/>
+
+    <!-- ========== NICK WILDE (Right side, leaning warmly left) ========== -->
+    <g transform="translate(132, 0)">
+      <!-- Legs & Paws -->
+      <path d="M52 280 L48 348 L30 360 Q22 366 42 368 L68 364 L74 282 Z" fill="#7c2d12"/>
+      <path d="M46 274 L78 274 L76 334 L44 334 Z" fill="url(#nPantsH)"/>
+      <path d="M84 280 L96 348 L120 358 Q132 364 112 368 L84 366 L76 282 Z" fill="#7c2d12"/>
+      <path d="M78 274 L110 274 L112 334 L80 334 Z" fill="url(#nPantsH)"/>
+
+      <!-- Pink Hawaiian Shirt -->
+      <path d="M36 168 Q78 158 118 168 L126 278 Q78 288 32 278 Z" fill="url(#nShirtH)"/>
+      <g fill="#fbcfe8" opacity="0.32">
+        <circle cx="96" cy="206" r="10"/><circle cx="104" cy="248" r="8"/>
+      </g>
+      <polygon points="56,166 76,188 48,190" fill="#be185d"/>
+      <polygon points="96,166 76,188 104,190" fill="#be185d"/>
+      <path d="M70 176 L80 176 L84 252 L74 266 L64 252 Z" fill="url(#nTieH)"/>
+      <circle cx="74" cy="212" r="5" fill="#fbcfe8"/>
+
+      <!-- Back Arm wrapping around Judy's shoulders -->
+      <path d="M42 174 Q-4 176 -26 202 Q-34 214 -18 220 Q12 204 48 196 Z" fill="url(#nFurH)"/>
+      <path d="M36 166 Q16 174 14 202 L44 202 L48 176 Z" fill="url(#nShirtH)"/>
+      <ellipse cx="-24" cy="212" rx="12" ry="10" fill="#7c2d12"/>
+
+      <!-- Nick's Head tilted gently left toward Judy -->
+      <g transform="rotate(-10 74 126)">
+        <g transform="rotate(-12 48 76)">
+          <path d="M30 100 L48 8 L66 100 Z" fill="url(#nFurH)"/>
+          <path d="M38 92 L48 30 L58 92 Z" fill="#fed7aa"/>
+          <path d="M42 32 L48 8 L54 32 Z" fill="#431407"/>
+        </g>
+        <g transform="rotate(14 106 76)">
+          <path d="M88 100 L106 8 L124 100 Z" fill="url(#nFurH)"/>
+          <path d="M96 92 L106 30 L116 92 Z" fill="#fed7aa"/>
+          <path d="M100 32 L106 8 L112 32 Z" fill="#431407"/>
+        </g>
+
+        <path d="M26 124 Q30 78 76 78 Q122 78 126 124 Q138 142 110 162 Q76 174 42 162 Q14 142 26 124 Z" fill="url(#nFurH)"/>
+        <path d="M18 138 Q42 122 76 132 Q110 122 134 138 Q118 164 76 170 Q34 164 18 138 Z" fill="url(#nCheekH)"/>
+
+        <!-- Happy Closed Loving Eyes + Warm Smile -->
+        <path d="M44 116 Q56 105 68 116" fill="none" stroke="#431407" stroke-width="3.8" stroke-linecap="round"/>
+        <path d="M86 116 Q98 105 110 116" fill="none" stroke="#431407" stroke-width="3.8" stroke-linecap="round"/>
+        <ellipse cx="42" cy="132" rx="9" ry="5" fill="#fb7185" opacity="0.36"/>
+        <ellipse cx="110" cy="132" rx="9" ry="5" fill="#fb7185" opacity="0.36"/>
+        <ellipse cx="76" cy="136" rx="9" ry="6.5" fill="#1e1b4b"/>
+        <path d="M56 146 Q76 162 96 146" fill="none" stroke="#431407" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ========== JUDY HOPPS (Left side, leaning happily into Nick's hug) ========== -->
+    <g transform="translate(46, 26)">
+      <!-- Fluffy White Tail -->
+      <circle cx="42" cy="242" r="17" fill="url(#jMuzzleH)"/>
+
+      <!-- Legs & Paws -->
+      <path d="M68 250 L56 300 L44 316 Q36 322 54 324 L74 320 L84 252 Z" fill="url(#jPantsH)"/>
+      <ellipse cx="56" cy="320" rx="20" ry="8" fill="url(#jMuzzleH)"/>
+      <path d="M96 250 L114 300 L124 316 Q132 322 114 324 L96 320 L84 252 Z" fill="url(#jPantsH)"/>
+      <ellipse cx="114" cy="320" rx="20" ry="8" fill="url(#jMuzzleH)"/>
+
+      <!-- Blue Denim Jacket -->
+      <path d="M58 182 Q90 174 122 182 L128 254 Q90 264 52 254 Z" fill="url(#jJacketH)"/>
+      <path d="M82 182 L102 182 L98 232 L86 232 Z" fill="#7dd3fc"/>
+      <rect x="54" y="234" width="72" height="13" rx="5" fill="#1e293b"/>
+
+      <!-- Judy's Head tilted happily right toward Nick -->
+      <g transform="rotate(12 92 142)">
+        <g transform="rotate(-14 68 110)">
+          <ellipse cx="66" cy="58" rx="17" ry="54" fill="url(#jEarOutH)"/>
+          <ellipse cx="67" cy="62" rx="9.5" ry="40" fill="url(#jEarInH)"/>
+          <ellipse cx="66" cy="10" rx="7.5" ry="5.5" fill="#475569" opacity="0.65"/>
+        </g>
+        <g transform="rotate(10 112 110)">
+          <ellipse cx="114" cy="54" rx="17" ry="56" fill="url(#jEarOutH)"/>
+          <ellipse cx="113" cy="58" rx="9.5" ry="42" fill="url(#jEarInH)"/>
+          <ellipse cx="114" cy="6" rx="7.5" ry="5.5" fill="#475569" opacity="0.65"/>
+        </g>
+
+        <ellipse cx="92" cy="140" rx="46" ry="42" fill="url(#jHeadH)"/>
+        <path d="M48 148 Q40 156 52 164 Q68 176 92 176 Q116 176 132 164 Q144 156 136 148 Z" fill="url(#jMuzzleH)"/>
+
+        <!-- Happy Smiling Closed Bunny Eyes + Blush -->
+        <path d="M62 134 Q73 122 84 134" fill="none" stroke="#1e293b" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M100 134 Q111 122 122 134" fill="none" stroke="#1e293b" stroke-width="3.6" stroke-linecap="round"/>
+        <ellipse cx="60" cy="148" rx="8.5" ry="4.8" fill="#f472b6" opacity="0.45"/>
+        <ellipse cx="124" cy="148" rx="8.5" ry="4.8" fill="#f472b6" opacity="0.45"/>
+        <ellipse cx="92" cy="151" rx="6.5" ry="4.5" fill="#fb7185"/>
+        <path d="M77 160 Q92 171 107 160" fill="#ffffff" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Judy's Arm hugging across Nick's chest -->
+      <path d="M112 190 Q148 198 168 214 Q174 226 158 230 Q132 222 104 210 Z" fill="url(#jJacketH)" stroke="#1e40af" stroke-width="1.5"/>
+      <ellipse cx="166" cy="222" rx="11" ry="8" fill="url(#jMuzzleH)"/>
+    </g>
+
+    <!-- Nick's Front Arm Hugging Around Judy's Waist -->
+    <g transform="translate(132, 0)">
+      <path d="M114 176 Q132 224 72 246 Q46 254 32 242 Q32 228 54 228 Q94 220 98 184 Z" fill="url(#nFurH)"/>
+      <path d="M118 166 Q134 182 130 210 L102 208 L104 176 Z" fill="url(#nShirtH)"/>
+      <ellipse cx="34" cy="238" rx="11" ry="9.5" fill="#7c2d12"/>
+    </g>
+
+    <!-- Floating Love Heart cleanly above their heads -->
+    <g transform="translate(172, 22) scale(0.58) translate(-180, -70)">
+      <path d="M180 68 C166 48 134 55 138 82 C142 104 180 128 180 128 C180 128 218 104 222 82 C226 55 194 48 180 68 Z" fill="#ff9ebb" stroke="#ffffff" stroke-width="6"/>
+    </g>
+  </g>
+</svg>
